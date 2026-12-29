@@ -14,25 +14,6 @@
       <!-- 中欄：社群帳號 -->
       <div class="hero__center">
         <div class="hero__social">
-          <a href="https://www.instagram.com/_daniellife_" target="_blank" class="hero__social-link">
-            <!-- Instagram brand icon -->
-            <svg class="hero__social-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-              <defs>
-                <radialGradient id="ig-grad" cx="30%" cy="107%" r="150%">
-                  <stop offset="0%" stop-color="#fdf497"/>
-                  <stop offset="5%" stop-color="#fdf497"/>
-                  <stop offset="45%" stop-color="#fd5949"/>
-                  <stop offset="60%" stop-color="#d6249f"/>
-                  <stop offset="90%" stop-color="#285AEB"/>
-                </radialGradient>
-              </defs>
-              <rect width="24" height="24" rx="6" fill="url(#ig-grad)"/>
-              <circle cx="12" cy="12" r="4.5" fill="none" stroke="#fff" stroke-width="1.8"/>
-              <circle cx="17.5" cy="6.5" r="1.1" fill="#fff"/>
-              <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="1.6"/>
-            </svg>
-            _daniellife_
-          </a>
           <a href="https://www.linkedin.com/in/yenting2003" target="_blank" class="hero__social-link">
             <!-- LinkedIn brand icon -->
             <svg class="hero__social-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">

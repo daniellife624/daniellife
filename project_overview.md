@@ -378,7 +378,7 @@ AdminView.handleModalSave → validateForm(fd) → saveModal(fd, files)
 
 **HeroCard（3 欄）**
 - 左：姓名、台北/臺中/男/特質、職務標籤列
-- 中：96px 圓形照片×2、Instagram `_daniellife_`、LinkedIn `yenting2003`
+- 中：96px 圓形照片×2、LinkedIn `yenting2003`
 - 右：格言卡「你不需要很厲害才能開始 / 但至少要勇於嘗試」
 
 **其他 Section**
